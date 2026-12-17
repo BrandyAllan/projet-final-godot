@@ -1,4 +1,21 @@
 {
+	"intro_2050": {
+	"nom": "June",
+	"lignes": [
+	  "Année 2050...",
+	  "Depuis l'accident de maman, tout a changé.",
+	  "Elle a oublié une partie de sa vie.",
+	  "Ses souvenirs de jeunesse, sa rencontre avec papa...",
+	  "Elle ne se souvient même plus de ce qui les a réunis.",
+	  "Aujourd'hui, elle envisage de le quitter.",
+	  "En fouillant dans ses affaires, j'ai retrouvé son ancien journal intime.",
+	  "Trois photographies effacées étaient glissées entre les pages.",
+	  "Si seulement je pouvais retrouver ces souvenirs...",
+	  "Mes paupières deviennent lourdes...",
+      "Qu'est-ce qui m'arrive ?"
+	],
+	"pose_drapeau": "intro_terminee"
+  },
 	"journal_cinema": {
 	"nom": "Journal intime",
 	"lignes": [
@@ -23,12 +40,18 @@
 	],
 	"pose_drapeau": "journal_karaoke_lu"
   },
-  "carte_intro": {
-	"nom": "Narrateur",
+	"carte_intro": {
+	"nom": "June",
 	"lignes": [
-	  "Bienvenue ! Trois lieux t'attendent : le marché, la rivière et la colline.",
-	  "Déplace-toi avec les flèches ou ZQSD. Appuie sur E pour parler ou agir.",
-      "Commence par le marché."
+	  "Été 2000...",
+	  "Attends... Où est-ce que je suis ?",
+	  "Ce téléphone à clapet... Ces vêtements...",
+	  "Mais... c'est le visage de maman dans le miroir !",
+	  "Je suis dans le corps de ma mère adolescente ?!",
+	  "Son journal intime est toujours avec moi.",
+	  "Ces trois photographies... Je dois retrouver les souvenirs qui leur correspondent.",
+	  "Commençons par sa chambre.",
+      "Utilise les flèches ou ZQSD pour te déplacer et E pour interagir."
 	]
   },
   "marche_arrivee": {

@@ -5,3 +5,5 @@ res://scenes/lieu_2_riviere.tscn
 res://scenes/lieu_3_colline.tscn
 res://dialogues/dialogues.json
 res://scripts/lieu.gd
+res://scenes/intro.tscn
+res://scenes/intro.gd
