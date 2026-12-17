@@ -13,6 +13,18 @@ var inventaire: Array[String] = []
 ## Résultats des minijeux : nom -> { "reussi": bool, "score": int }
 var minijeux: Dictionary = {}
 
+# Correspondance entre les minijeux et les photos
+const RECOMPENSES := {
+	"tri_marche": "photo_1",
+	"tri_riviere": "photo_2",
+	"tri_colline": "photo_3",
+	"tri": "photo_1",
+	"cinema": "photo_2",
+	"karaoke": "photo_3"
+}
+
+const TOTAL_PHOTOS := 3
+
 ## Repère (Marker2D) où le joueur apparaît dans la prochaine scène.
 var point_arrivee := ""
 ## Scène à rejoindre à la fin d'un minijeu.
@@ -55,10 +67,39 @@ func a_objet(nom: String) -> bool:
 ## "minijeu_<nom>_reussi" quand le défi est réussi.
 func enregistrer_minijeu(nom: String, reussi: bool, score: int) -> void:
 	var deja_reussi := minijeu_reussi(nom)
-	minijeux[nom] = {"reussi": reussi or deja_reussi, "score": score}
+
+	minijeux[nom] = {
+		"reussi": reussi or deja_reussi,
+		"score": score
+	}
+
 	if reussi:
 		poser_drapeau(drapeau_minijeu(nom))
 
+		if RECOMPENSES.has(nom):
+			var photo: String = RECOMPENSES[nom]
+			ajouter_objet(photo)
+
+			print("Inventaire : ", inventaire)
+			print("Photos : ", nombre_photos(), "/", TOTAL_PHOTOS)
+
+			if toutes_photos_obtenues():
+				print("Tous les souvenirs sont réunis !")
+				
+# --- Gestion des souvenirs ---
+
+func nombre_photos() -> int:
+	var total := 0
+
+	for i in range(1, TOTAL_PHOTOS + 1):
+		if a_objet("photo_" + str(i)):
+			total += 1
+
+	return total
+
+
+func toutes_photos_obtenues() -> bool:
+	return nombre_photos() == TOTAL_PHOTOS
 
 func minijeu_tente(nom: String) -> bool:
 	return minijeux.has(nom)

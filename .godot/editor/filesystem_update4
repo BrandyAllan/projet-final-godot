@@ -1,0 +1,5 @@
+res://scenes/carte.tscn
+res://scripts/game_state.gd
+res://scenes/lieu_1_marche.tscn
+res://scenes/lieu_2_riviere.tscn
+res://scenes/lieu_3_colline.tscn
