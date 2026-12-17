@@ -25,6 +25,9 @@ const RECOMPENSES := {
 
 const TOTAL_PHOTOS := 3
 
+# Objet bonus
+const TICKET_CINEMA := "ticket_cinema_trouve"
+
 ## Repère (Marker2D) où le joueur apparaît dans la prochaine scène.
 var point_arrivee := ""
 ## Scène à rejoindre à la fin d'un minijeu.
@@ -114,7 +117,19 @@ func minijeu_reussi(nom: String) -> bool:
 func drapeau_minijeu(nom: String) -> String:
 	return "minijeu_" + nom + "_reussi"
 
+# --- Gestion du ticket de cinéma ---
 
+func obtenir_ticket_cinema() -> void:
+	if a_ticket_cinema():
+		return
+
+	ajouter_objet(TICKET_CINEMA)
+	print("Ticket de cinéma obtenu !")
+
+
+func a_ticket_cinema() -> bool:
+	return a_objet(TICKET_CINEMA)
+	
 # --- Divers -----------------------------------------------------------------
 
 func reinitialiser() -> void:
