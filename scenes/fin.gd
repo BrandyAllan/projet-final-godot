@@ -26,3 +26,17 @@ func _ready() -> void:
 
 	add_child(titre)
 	titre.size = get_viewport_rect().size
+	
+	# Bouton retour au menu
+	var retour := Button.new()
+	retour.text = "Retour au menu"
+	retour.size = Vector2(240, 52)
+	retour.position = get_viewport_rect().size / 2 + Vector2(-120, 65)
+
+	add_child(retour)
+
+	retour.pressed.connect(_retour_menu)
+	retour.grab_focus()
+	
+func _retour_menu() -> void:
+	Transition.aller_vers("res://scenes/menu.tscn")

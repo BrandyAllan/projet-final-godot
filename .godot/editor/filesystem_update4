@@ -9,3 +9,5 @@ res://scenes/intro.tscn
 res://scenes/intro.gd
 res://scenes/fin.tscn
 res://scenes/fin.gd
+res://scenes/menu.tscn
+res://scenes/menu.gd

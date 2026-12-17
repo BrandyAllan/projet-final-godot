@@ -2,7 +2,11 @@ extends Node2D
 
 
 func _ready() -> void:
-	# Fond provisoire de l'introduction
+	# Attendre la fin de la transition
+	while Transition.occupe:
+		await get_tree().process_frame
+
+	# Fond provisoire
 	RenderingServer.set_default_clear_color(Color("#17172B"))
 
 	# Lecture de l'introduction

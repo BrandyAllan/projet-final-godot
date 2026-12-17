@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://vyfv05dpexpp"]
+
+[ext_resource type="Script" uid="uid://c60a0h3ow7iu8" path="res://scenes/menu.gd" id="1_yqeox"]
+
+[node name="Menu" type="CenterContainer" unique_id=1186100251]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_yqeox")
