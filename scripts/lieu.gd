@@ -50,7 +50,15 @@ func _sequence_arrivee() -> void:
 		await Dialogue.jouer(dialogue_arrivee)
 
 	# Lecture du journal uniquement sur la carte
+		# Gestion de la progression sur la carte
 	if nom_lieu == "carte":
+
+		# Retour en 2050 si les trois photos sont réunies
+		if GameState.toutes_photos_obtenues():
+			Transition.aller_vers("res://scenes/fin.tscn")
+			return
+
+		# Sinon, consulter le journal intime
 		await _lire_journal()
 
 	# Lancement automatique du minijeu

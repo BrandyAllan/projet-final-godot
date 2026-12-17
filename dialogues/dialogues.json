@@ -1,4 +1,25 @@
 {
+	  "fin_2050": {
+	"nom": "June",
+	"lignes": [
+	  "Les trois photographies brillent soudainement...",
+	  "Tout devient blanc...",
+	  "2050.",
+	  "Je suis de retour dans ma chambre.",
+	  "Le journal de maman est toujours entre mes mains.",
+	  "Mais cette fois, les trois photographies sont parfaitement visibles.",
+	  "Je me précipite dans le salon pour les lui montrer.",
+	  "Maman regarde les photos une à une.",
+	  "Des larmes coulent sur ses joues.",
+	  "Elle se souvient de la photo de classe...",
+	  "De cette séance de cinéma...",
+	  "Et de cette chanson qu'ils avaient chantée ensemble.",
+	  "Elle se tourne vers papa et lui sourit.",
+	  "Ces souvenirs sont enfin revenus.",
+      "Et moi, je n'oublierai jamais cet été 2000."
+	],
+	"pose_drapeau": "jeu_termine"
+  },
 	"intro_2050": {
 	"nom": "June",
 	"lignes": [

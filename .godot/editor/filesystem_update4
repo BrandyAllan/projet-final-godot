@@ -7,3 +7,5 @@ res://dialogues/dialogues.json
 res://scripts/lieu.gd
 res://scenes/intro.tscn
 res://scenes/intro.gd
+res://scenes/fin.tscn
+res://scenes/fin.gd
