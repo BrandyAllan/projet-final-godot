@@ -38,13 +38,22 @@ func _ready() -> void:
 
 
 func _sequence_arrivee() -> void:
-	# Attend la fin du fondu d'ouverture avant de commencer.
+	# Attendre la fin de la transition
 	await get_tree().process_frame
+
 	while Transition.occupe:
 		await get_tree().process_frame
+
+	# Dialogue de première arrivée
 	if dialogue_arrivee != "" and not GameState.a_drapeau("vu_" + nom_lieu):
 		GameState.poser_drapeau("vu_" + nom_lieu)
 		await Dialogue.jouer(dialogue_arrivee)
+
+	# Lecture du journal uniquement sur la carte
+	if nom_lieu == "carte":
+		await _lire_journal()
+
+	# Lancement automatique du minijeu
 	if minijeu_scene != "" and not GameState.minijeu_tente(minijeu_nom):
 		lancer_minijeu()
 
@@ -118,3 +127,14 @@ func _maj_hud() -> void:
 
 func _on_objet_ajoute(_nom: String) -> void:
 	_maj_hud()
+	
+# --- Journal intime ---
+
+func _lire_journal() -> void:
+	# Après la réussite du premier minijeu
+	if GameState.minijeu_reussi("tri") and not GameState.a_drapeau("journal_cinema_lu"):
+		await Dialogue.jouer("journal_cinema")
+
+	# Après la réussite du deuxième minijeu
+	elif GameState.minijeu_reussi("cinema") and not GameState.a_drapeau("journal_karaoke_lu"):
+		await Dialogue.jouer("journal_karaoke")

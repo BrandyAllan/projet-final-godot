@@ -34,16 +34,16 @@ taille = Vector2(220, 150)
 position = Vector2(640, 230)
 destination = "res://scenes/lieu_2_riviere.tscn"
 libelle = "Cinéma"
-drapeau_requis = "minijeu_tri_reussi"
-message_bloque = "Je dois d'abord retrouver mon premier souvenir dans la chambre."
+drapeau_requis = "journal_cinema_lu"
+message_bloque = "Je dois d'abord retrouver mon premier souvenir et consulter mon journal."
 taille = Vector2(220, 150)
 
 [node name="SortieColline" parent="." unique_id=369879411 instance=ExtResource("3")]
 position = Vector2(1020, 230)
 destination = "res://scenes/lieu_3_colline.tscn"
 libelle = "Karaoké"
-drapeau_requis = "minijeu_cinema_reussi"
-message_bloque = "Je dois d'abord retrouver mon deuxième souvenir au cinéma."
+drapeau_requis = "journal_karaoke_lu"
+message_bloque = "Mon journal ne m'a pas encore révélé la prochaine destination."
 taille = Vector2(220, 150)
 
 [node name="Joueur" parent="." unique_id=520408275 instance=ExtResource("2")]
